@@ -1,0 +1,20 @@
+# Emacs with Win32 IME patch
+
+This repository contains `ime` branch where the IME patch from [gnupack](http://sourceforge.jp/projects/gnupack/) is applied.
+
+It contains only IME part of the patch in [gnupack](http://sourceforge.jp/projects/gnupack/), excludes some functions, such as migemo.
+
+## Patch History
+
+1. Create `ime-24.3` branch from Emacs 24.3 (tag: `emacs-24.3`)
+2. Apply IME part of `emacs-24.3-ime-2013-05-03.patch.tar.gz`
+3. Create `ime` branch from Emacs 24.3.92 (tag: `emacs-24.3.92`)
+4. Merge `ime-24.3` branch to `ime` branch with some fixes
+5. Merge tag `emacs-24.3.93` to `ime` branch.
+6. Merge tag `emacs-24.3.94` to `ime` branch.
+7. Merge tag `emacs-24.4` to `ime` branch.
+
+## Building
+
+* Basically, follow [NTEmacs64](https://github.com/chuntaro/NTEmacs64)
+* Add `--enable-win32-ime` option to arguments of configure.

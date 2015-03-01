@@ -13,8 +13,16 @@ It contains only IME part of the patch in [gnupack](http://sourceforge.jp/projec
 5. Merge tag `emacs-24.3.93` to `ime` branch.
 6. Merge tag `emacs-24.3.94` to `ime` branch.
 7. Merge tag `emacs-24.4` to `ime` branch.
+8. Merge tag `emacs-24.4.90` to `ime` branch.
 
 ## Building
 
 * Basically, follow [NTEmacs64](https://github.com/chuntaro/NTEmacs64)
-* Add `--enable-win32-ime` option to arguments of configure.
+* Add `--enable-win32-ime` and `--without-pop` options to arguments of configure.
+
+```bash
+$ export MSYSTEM=MINGW32
+$ CFLAGS='-Ofast -march=corei7 -mtune=corei7' ./configure --enable-win32-ime --without-pop
+$ make bootstrap
+$ make install
+```

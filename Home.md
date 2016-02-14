@@ -25,7 +25,6 @@ It contains only IME part of the patch in [gnupack](http://sourceforge.jp/projec
 * Add `--enable-win32-ime` and `--without-pop` options to arguments of configure.
 
 ```bash
-$ export MSYSTEM=MINGW32
 $ ./autogen.sh
 $ CFLAGS='-Ofast -march=corei7 -mtune=corei7' ./configure --enable-win32-ime --without-pop
 $ make bootstrap

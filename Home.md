@@ -20,6 +20,7 @@ It contains only IME part of the patch in [gnupack](http://sourceforge.jp/projec
 12. Merge tag `emacs-24.5` to `ime` branch.
 13. Merge tag `emacs-25.0.90` to `ime` branch.
 14. Merge tag `emacs-25.0.91` to `ime` branch with some fixes.
+15. Merge tag `emacs-25.0.92` to `ime` branch with fix for PATH_INFO.
 
 ## Building
 
@@ -28,7 +29,7 @@ It contains only IME part of the patch in [gnupack](http://sourceforge.jp/projec
 
 ```bash
 $ ./autogen.sh
-$ CFLAGS='-Ofast -march=corei7 -mtune=corei7' ./configure --enable-win32-ime --without-pop
+$ CFLAGS='-Ofast -march=corei7 -mtune=corei7' ./configure --enable-win32-ime
 $ make bootstrap
 $ make install
 ```

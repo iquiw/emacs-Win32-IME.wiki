@@ -29,6 +29,7 @@ It contains only IME part of the patch in [gnupack](http://sourceforge.jp/projec
 21. Merge tag `emacs-25.1` to `ime` branch.
 22. Merge tag `emacs-25.1.90` to `ime` branch.
 23. Merge tag `emacs-25.1.91` to `ime` branch.
+24. Merge tag `emacs-25.2-rc1` to `ime` branch.
 
 ## Building
 
